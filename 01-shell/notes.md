@@ -72,3 +72,33 @@ It removes the special meaning of the next character in the shell.
 \" - preserves a quotation mark
 \\- escape a backslash
 ```
+
+
+## File System And Hierarchy
+
+A file system organizes files and directories in a
+hierarchical, tree-like structure, starting from the
+root directory (/).
+
+### Example of a macOS File System
+
+```text
+/                         # Root directory
+├── Applications/
+├── System/
+├── Library/
+├── bin/
+│   ├── ls
+│   └── echo
+├── usr/
+│   └── bin/
+├── etc/
+└── Users/
+    └── jamishabade/      # Home directory (~)
+        ├── Desktop/
+        │   └── missing_semester/
+        │       └── README.md
+        ├── Documents/
+        ├── Downloads/
+        └── Pictures/
+```
