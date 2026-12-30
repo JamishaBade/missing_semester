@@ -57,7 +57,17 @@ cd "My Project" ->  this is correct
 echo = command 
 hello world = argument 1 
 ```
+## Imporant Core Shell Commands and References 
+```
+1. pwd - print working directory
+2. cd - change directory
+3. ls - list directory content
+4. / - root directory
+5. ~ - home directory
+6. . - current directory
+7. .. - parent directory
 
+```
 
 ### Backslash and Argument Parsing
 
