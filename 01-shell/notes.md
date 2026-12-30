@@ -62,6 +62,13 @@ cd "My Project" ->  this is correct
 echo = command 
 hello world = argument 1 
 ```
+
+### PATH environment variable
+
+PATH is an environment variable that contains a list of directories where the shell searches for executable programs.
+
+The shell searches these directories from left to right until it finds a suitable executable.
+
 ## Important Core Shell Commands and References
 
 ### Filesystem Navigation
@@ -120,6 +127,7 @@ hello world = argument 1
 
 A backslash is an escape character.
 It removes the special meaning of the next character in the shell.
+
 
 
 ```
