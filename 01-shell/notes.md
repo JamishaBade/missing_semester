@@ -167,3 +167,77 @@ root directory (/).
         ├── Downloads/
         └── Pictures/
 ```
+
+
+## Listing Commands and Understanding PATH
+
+### ls — List directory contents
+
+- `ls /bin` — Lists all files and command programs inside `/bin`.
+- `ls -l /bin` — Lists everything inside `/bin` with detailed information.
+- `ls -l /bin/sh` — Displays detailed information about the `sh` executable.
+- `ls -l /bin/zsh` — Displays detailed information about the `zsh` executable.
+- `ls -a` — Includes hidden files and directories.
+
+### Understanding ls -l Output
+
+Example:
+
+```bash
+ls -l /bin/sh
+```
+
+Output:
+
+```text
+-rwxr-xr-x  1 root  wheel  101232 Oct 28 2025 /bin/sh
+```
+
+| Component | Meaning |
+|---|---|
+| `-` | Regular file |
+| `rwx` | Owner can read, write, and execute |
+| `r-x` | Group can read and execute |
+| `r-x` | Others can read and execute |
+| `1` | Number of hard links |
+| `root` | File owner |
+| `wheel` | Group owner |
+| `101232` | File size in bytes |
+| `Oct 28 2025` | Last modification date |
+| `/bin/sh` | File path |
+
+### which — Locate commands
+
+```bash
+which zsh
+which -a zsh
+```
+
+- `which zsh` — Shows the location of the command.
+- `which -a zsh` — Shows all matching executable locations in PATH.
+
+### PATH — Command search directories
+
+```bash
+echo $PATH
+```
+
+PATH is an environment variable containing a list of
+directories separated by colons.
+
+When an external command is entered, the shell searches
+these directories from left to right for a matching
+executable.
+
+The `$` performs parameter expansion, replacing PATH
+with its stored value.
+
+### Important Notes
+
+- `/bin` is a directory containing executable programs.
+- `/bin/sh` is an individual executable file.
+- Not all commands are stored inside `/bin`.
+- Some commands are built directly into the shell.
+- Different computers may have different PATH values.
+- Installing development tools can add directories to PATH.
+- macOS and Linux may have different command locations.
