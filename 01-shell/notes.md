@@ -128,8 +128,6 @@ The shell searches these directories from left to right until it finds a suitabl
 A backslash is an escape character.
 It removes the special meaning of the next character in the shell.
 
-
-
 ```
 \ - preserves a space 
 \$ - treats $ literally
